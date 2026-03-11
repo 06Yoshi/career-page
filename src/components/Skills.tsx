@@ -1,22 +1,22 @@
 const skillCategories = [
   {
-    title: "フロントエンド",
+    title: "FRONTEND",
     skills: ["Next.js / React", "TypeScript", "Tailwind CSS", "Streamlit", "Recharts / Plotly"],
   },
   {
-    title: "バックエンド / データ",
+    title: "BACKEND / DATA",
     skills: ["Python (pandas, openpyxl)", "Node.js", "Google Apps Script", "Supabase (PostgreSQL)", "SQL"],
   },
   {
-    title: "API連携",
+    title: "API INTEGRATION",
     skills: ["freee会計", "jinjer勤怠", "スマレジPOS", "ネクストエンジン", "Slack / Gmail / LINE"],
   },
   {
-    title: "AI / デプロイ",
+    title: "AI / DEPLOY",
     skills: ["Claude Code / Claude API", "Claude Vision (OCR)", "Google Gemini", "Vercel", "Git / GitHub"],
   },
   {
-    title: "業務知識（FP&A関連）",
+    title: "FP&A / BUSINESS",
     skills: [
       "月次/四半期/年次決算",
       "予実管理・差異分析",
@@ -29,25 +29,25 @@ const skillCategories = [
 
 export function Skills() {
   return (
-    <section id="skills" className="mx-auto max-w-5xl px-6 py-24">
-      <h2 className="mb-2 text-sm font-semibold uppercase tracking-widest text-accent">
-        Skills
+    <section id="skills" className="mx-auto max-w-5xl px-8 py-28">
+      <p className="mb-3 text-[12px] tracking-[0.3em] text-muted">SKILLS</p>
+      <h2 className="mb-16 text-3xl font-bold tracking-tight md:text-4xl">
+        スキルセット
       </h2>
-      <h3 className="mb-10 text-3xl font-bold">スキルセット</h3>
 
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {skillCategories.map((cat) => (
-          <div
-            key={cat.title}
-            className="rounded-xl border border-border bg-card p-6"
-          >
-            <h4 className="mb-4 text-sm font-semibold text-accent">
+          <div key={cat.title} className="group">
+            <h3 className="mb-5 text-[12px] font-semibold tracking-[0.2em] text-accent">
               {cat.title}
-            </h4>
-            <ul className="space-y-2">
+            </h3>
+            <ul className="space-y-3">
               {cat.skills.map((skill) => (
-                <li key={skill} className="flex items-start gap-2 text-sm text-muted">
-                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                <li
+                  key={skill}
+                  className="flex items-center gap-3 text-[14px] text-muted"
+                >
+                  <span className="h-px w-4 bg-border" />
                   {skill}
                 </li>
               ))}

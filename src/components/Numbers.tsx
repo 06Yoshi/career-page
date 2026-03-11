@@ -7,13 +7,13 @@ const stats = [
 
 export function Numbers() {
   return (
-    <section className="border-y border-border bg-card py-16">
-      <div className="mx-auto max-w-4xl px-6">
-        <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
+    <section className="bg-hero-bg py-20">
+      <div className="mx-auto max-w-5xl px-8">
+        <div className="grid grid-cols-2 gap-12 md:grid-cols-4">
           {stats.map((s) => (
             <div key={s.label} className="text-center">
-              <p className="text-4xl font-bold text-accent">{s.value}</p>
-              <p className="mt-2 whitespace-pre-line text-sm text-muted">
+              <p className="text-5xl font-bold text-white">{s.value}</p>
+              <p className="mt-3 whitespace-pre-line text-[13px] leading-[1.6] text-white/50">
                 {s.label}
               </p>
             </div>

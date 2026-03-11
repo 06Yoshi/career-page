@@ -1,11 +1,11 @@
 export function Header() {
   return (
-    <header className="fixed top-0 z-50 w-full border-b border-border bg-card/80 backdrop-blur-md">
-      <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-3">
-        <span className="font-mono text-sm font-semibold tracking-tight text-accent">
-          Y.Ikeda
+    <header className="fixed top-0 z-50 w-full bg-white/90 backdrop-blur-md">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-8 py-5">
+        <span className="text-sm font-bold tracking-[0.15em] text-accent">
+          YOSHIAKI IKEDA
         </span>
-        <nav className="flex gap-6 text-sm text-muted">
+        <nav className="hidden items-center gap-8 text-[13px] tracking-wide text-muted md:flex">
           <a href="#about" className="transition hover:text-foreground">
             About
           </a>
@@ -21,8 +21,15 @@ export function Header() {
           <a href="#improvements" className="transition hover:text-foreground">
             Impact
           </a>
+          <a
+            href="#contact"
+            className="rounded-full bg-accent px-5 py-2 text-[12px] font-medium text-white transition hover:opacity-80"
+          >
+            Contact
+          </a>
         </nav>
       </div>
+      <div className="h-px bg-border" />
     </header>
   );
 }

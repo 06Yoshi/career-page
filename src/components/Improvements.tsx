@@ -49,53 +49,46 @@ const improvements = [
   },
 ];
 
-const areaColor: Record<string, string> = {
-  "経理": "bg-blue-100 text-blue-700",
-  "労務": "bg-purple-100 text-purple-700",
-  "店舗管理": "bg-emerald-100 text-emerald-700",
-  "契約管理": "bg-orange-100 text-orange-700",
-};
-
 export function Improvements() {
   return (
-    <section id="improvements" className="border-t border-border bg-card py-24">
-      <div className="mx-auto max-w-5xl px-6">
-        <h2 className="mb-2 text-sm font-semibold uppercase tracking-widest text-accent">
-          Impact
+    <section id="improvements" className="py-28">
+      <div className="mx-auto max-w-5xl px-8">
+        <p className="mb-3 text-[12px] tracking-[0.3em] text-muted">IMPACT</p>
+        <h2 className="mb-16 text-3xl font-bold tracking-tight md:text-4xl">
+          業務改善の実績
         </h2>
-        <h3 className="mb-10 text-3xl font-bold">業務改善の実績</h3>
 
-        <div className="space-y-6">
+        <div className="space-y-5">
           {improvements.map((item) => (
             <div
               key={item.title}
-              className="rounded-xl border border-border bg-background p-6 transition hover:shadow-md"
+              className="grid items-start gap-6 rounded-lg border border-border bg-white p-6 transition hover:shadow-sm sm:grid-cols-[100px_1fr_1fr]"
             >
-              <div className="mb-3 flex items-center gap-3">
-                <span
-                  className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${areaColor[item.area] ?? "bg-gray-100 text-gray-600"}`}
-                >
+              <div>
+                <span className="text-[12px] font-semibold tracking-[0.1em] text-accent">
                   {item.area}
                 </span>
-                <h4 className="text-sm font-semibold">{item.title}</h4>
+                <p className="mt-1 text-[14px] font-bold leading-snug">
+                  {item.title}
+                </p>
               </div>
-              <div className="grid gap-4 sm:grid-cols-2">
-                <div>
-                  <p className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-red-400">
-                    Before
-                  </p>
-                  <p className="text-[13px] leading-relaxed text-muted">
-                    {item.before}
-                  </p>
-                </div>
-                <div>
-                  <p className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-accent">
-                    After
-                  </p>
-                  <p className="text-[13px] leading-relaxed text-muted">
-                    {item.after}
-                  </p>
-                </div>
+
+              <div>
+                <p className="mb-1.5 text-[11px] font-semibold tracking-[0.15em] text-muted/40">
+                  BEFORE
+                </p>
+                <p className="text-[13px] leading-[1.8] text-muted">
+                  {item.before}
+                </p>
+              </div>
+
+              <div>
+                <p className="mb-1.5 text-[11px] font-semibold tracking-[0.15em] text-accent">
+                  AFTER
+                </p>
+                <p className="text-[13px] leading-[1.8] text-foreground">
+                  {item.after}
+                </p>
               </div>
             </div>
           ))}

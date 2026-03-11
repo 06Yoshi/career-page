@@ -88,79 +88,72 @@ const careers = [
 
 export function Career() {
   return (
-    <section id="career" className="mx-auto max-w-4xl px-6 py-24">
-      <h2 className="mb-2 text-sm font-semibold uppercase tracking-widest text-accent">
-        Career
-      </h2>
-      <h3 className="mb-10 text-3xl font-bold">職務経歴</h3>
+    <section id="career" className="bg-section-bg py-28">
+      <div className="mx-auto max-w-5xl px-8">
+        <p className="mb-3 text-[12px] tracking-[0.3em] text-muted">CAREER</p>
+        <h2 className="mb-16 text-3xl font-bold tracking-tight md:text-4xl">
+          職務経歴
+        </h2>
 
-      <div className="relative space-y-0">
-        {/* Timeline line */}
-        <div className="absolute left-[7px] top-2 bottom-2 w-px bg-border md:left-[119px]" />
+        <div className="relative space-y-0">
+          <div className="absolute left-[7px] top-2 bottom-2 w-px bg-border md:left-[135px]" />
 
-        {careers.map((job, i) => (
-          <div key={i} className="relative flex gap-6 pb-10 md:gap-8">
-            {/* Period - desktop */}
-            <div className="hidden w-24 shrink-0 pt-1 text-right md:block">
-              <span className="text-xs text-muted">{job.period}</span>
-            </div>
-
-            {/* Dot */}
-            <div className="relative shrink-0">
-              <div
-                className={`mt-1.5 h-3.5 w-3.5 rounded-full border-2 ${
-                  job.highlight
-                    ? "border-accent bg-accent"
-                    : "border-border bg-card"
-                }`}
-              />
-            </div>
-
-            {/* Content */}
-            <div
-              className={`flex-1 rounded-xl border p-5 transition ${
-                job.highlight
-                  ? "border-accent/30 bg-accent-light/30 shadow-sm"
-                  : "border-border bg-card hover:shadow-sm"
-              }`}
-            >
-              {/* Period - mobile */}
-              <p className="mb-1 text-xs text-muted md:hidden">{job.period}</p>
-
-              <div className="mb-1 flex flex-wrap items-baseline gap-2">
-                <h4 className="text-sm font-semibold">{job.company}</h4>
-                <span className="text-xs text-muted">{job.role}</span>
+          {careers.map((job, i) => (
+            <div key={i} className="relative flex gap-6 pb-10 md:gap-10">
+              <div className="hidden w-[120px] shrink-0 pt-1.5 text-right md:block">
+                <span className="text-[13px] tracking-wide text-muted">
+                  {job.period}
+                </span>
               </div>
 
-              {job.industry && (
-                <p className="mb-1 text-[11px] text-muted">
-                  {job.industry}
-                  {job.scale && ` / ${job.scale}`}
+              <div className="relative shrink-0">
+                <div
+                  className={`mt-2 h-3 w-3 rounded-full ${
+                    job.highlight ? "bg-accent" : "border-2 border-border bg-white"
+                  }`}
+                />
+              </div>
+
+              <div
+                className={`flex-1 rounded-lg border bg-white p-6 transition ${
+                  job.highlight
+                    ? "border-accent/20 shadow-sm"
+                    : "border-border hover:shadow-sm"
+                }`}
+              >
+                <p className="mb-1 text-[12px] text-muted md:hidden">
+                  {job.period}
                 </p>
-              )}
 
-              <p className="mb-3 text-[13px] leading-relaxed text-muted">
-                {job.description}
-              </p>
+                <h3 className="text-[15px] font-bold">{job.company}</h3>
+                <p className="mb-1 text-[13px] text-muted">{job.role}</p>
 
-              <ul className="space-y-1.5">
-                {job.achievements.map((a, j) => (
-                  <li
-                    key={j}
-                    className="flex items-start gap-2 text-[13px] text-foreground"
-                  >
-                    <span
-                      className={`mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full ${
-                        job.highlight ? "bg-accent" : "bg-muted/50"
-                      }`}
-                    />
-                    {a}
-                  </li>
-                ))}
-              </ul>
+                {job.industry && (
+                  <p className="mb-2 text-[12px] text-muted/60">
+                    {job.industry}
+                    {job.scale && ` / ${job.scale}`}
+                  </p>
+                )}
+
+                <p className="mb-4 text-[14px] leading-[1.8] text-muted">
+                  {job.description}
+                </p>
+
+                <ul className="space-y-2">
+                  {job.achievements.map((a, j) => (
+                    <li
+                      key={j}
+                      className="flex items-start gap-2.5 text-[13px] leading-[1.6] text-foreground"
+                    >
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                      {a}
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
-          </div>
-        ))}
+          ))}
+        </div>
       </div>
     </section>
   );
