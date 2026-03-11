@@ -4,23 +4,24 @@ export function Hero() {
       {/* Background typography decoration */}
       <div className="pointer-events-none absolute inset-0 flex items-center justify-center opacity-[0.04]">
         <span className="whitespace-nowrap text-[20vw] font-bold leading-none tracking-tighter">
-          FP&A
+          KAIZEN
         </span>
       </div>
 
       <p className="mb-6 text-[13px] tracking-[0.3em] text-white/50">
-        FINANCE × AI AUTOMATION
+        FP&A × OPERATIONS × AI
       </p>
 
       <h1 className="mb-8 max-w-3xl text-4xl font-bold leading-[1.3] tracking-tight sm:text-5xl md:text-[56px]">
-        経理・財務の現場から、
+        計数管理から現場改善まで、
         <br />
-        AIで業務を再設計する
+        数字で課題を解決する
       </h1>
 
       <p className="mb-12 max-w-xl text-[15px] leading-[1.9] text-white/60">
-        小売の現場から会計・事業管理へ。10年のキャリアで培った現場感覚と、
-        Claude Code / Python / GAS で独学構築した 40+ の自動化ツール。
+        小売の現場から会計・事業管理へ。10年のキャリアで培った
+        <br className="hidden sm:block" />
+        現場感覚 × 管理会計 × AI活用で、大小問わず改善を実行します。
       </p>
 
       <div className="flex gap-4">
@@ -31,10 +32,10 @@ export function Hero() {
           プロフィール
         </a>
         <a
-          href="#projects"
+          href="#skills"
           className="rounded-full border border-white/30 px-7 py-3 text-[13px] font-medium text-white transition hover:bg-white/10"
         >
-          実績を見る
+          3つの強み
         </a>
       </div>
 

@@ -13,7 +13,7 @@ export function Header() {
             Career
           </a>
           <a href="#skills" className="transition hover:text-foreground">
-            Skills
+            Strengths
           </a>
           <a href="#projects" className="transition hover:text-foreground">
             Projects
