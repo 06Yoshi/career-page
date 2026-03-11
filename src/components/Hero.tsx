@@ -8,32 +8,35 @@ export function Hero() {
         </span>
       </div>
 
-      <p className="mb-6 text-[13px] tracking-[0.3em] text-white/50">
+      <p className="mb-8 text-[13px] tracking-[0.3em] text-white/40">
         FP&A × OPERATIONS × AI
       </p>
 
-      <h1 className="mb-8 max-w-3xl text-4xl font-bold leading-[1.3] tracking-tight sm:text-5xl md:text-[56px]">
+      <h1 className="mb-6 max-w-4xl text-4xl font-bold leading-[1.2] tracking-tight sm:text-5xl md:text-[64px]">
         計数管理から現場改善まで、
-        <br />
+      </h1>
+      <h1 className="mb-10 max-w-4xl text-4xl font-bold leading-[1.2] tracking-tight text-accent-pop sm:text-5xl md:text-[64px]">
         数字で課題を解決する
       </h1>
 
-      <p className="mb-12 max-w-xl text-[15px] leading-[1.9] text-white/60">
-        小売の現場から会計・事業管理へ。10年のキャリアで培った
-        <br className="hidden sm:block" />
-        現場感覚 × 管理会計 × AI活用で、大小問わず改善を実行します。
+      <p className="mb-14 max-w-lg text-[15px] leading-[2] text-white/50">
+        小売の現場から会計・事業管理へ。
+        <br />
+        10年のキャリアで培った現場感覚 × 管理会計 × AI活用で、
+        <br />
+        大小問わず改善を実行します。
       </p>
 
       <div className="flex gap-4">
         <a
           href="#about"
-          className="rounded-full bg-white px-7 py-3 text-[13px] font-medium text-accent transition hover:opacity-90"
+          className="rounded-full bg-white px-8 py-3.5 text-[13px] font-semibold text-accent transition hover:opacity-90"
         >
           プロフィール
         </a>
         <a
           href="#skills"
-          className="rounded-full border border-white/30 px-7 py-3 text-[13px] font-medium text-white transition hover:bg-white/10"
+          className="rounded-full border border-white/25 px-8 py-3.5 text-[13px] font-medium text-white transition hover:bg-white/10"
         >
           3つの強み
         </a>
@@ -41,10 +44,10 @@ export function Hero() {
 
       {/* Scroll indicator */}
       <div className="absolute bottom-10 flex flex-col items-center gap-2">
-        <span className="text-[10px] tracking-[0.3em] text-white/30">
+        <span className="text-[10px] tracking-[0.3em] text-white/25">
           SCROLL DOWN
         </span>
-        <div className="h-8 w-px bg-white/20" />
+        <div className="h-8 w-px bg-white/15" />
       </div>
     </section>
   );

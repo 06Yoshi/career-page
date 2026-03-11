@@ -4,6 +4,7 @@
   --background: #ffffff;
   --foreground: #1a1a1a;
   --accent: #32373c;
+  --accent-pop: #2563eb;
   --accent-light: #f0f1f3;
   --muted: #71767b;
   --card: #ffffff;
@@ -16,6 +17,7 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-accent: var(--accent);
+  --color-accent-pop: var(--accent-pop);
   --color-accent-light: var(--accent-light);
   --color-muted: var(--muted);
   --color-card: var(--card);
