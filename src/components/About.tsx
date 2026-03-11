@@ -9,7 +9,10 @@ export function About() {
       <div className="grid gap-8 md:grid-cols-2">
         <div className="space-y-4 text-[15px] leading-relaxed text-muted">
           <p>
-            飲食・小売業界の事業会社で、経理・財務、人事・労務、複数店舗の計数管理を担当しています。
+            印刷業界での法人営業からキャリアをスタートし、
+            大手小売（東急ハンズ）で販売・会計・チームマネジメントを経験。
+            現在は食品メーカーで事業管理チームのアシスタントマネージャーとして、
+            経理・財務、人事・労務、複数店舗の計数管理とDX推進を担当しています。
           </p>
           <p>
             プログラミングの専門教育や開発職の経験はありません。
@@ -24,6 +27,15 @@ export function About() {
         </div>
 
         <div className="space-y-4">
+          <div className="rounded-xl border border-border bg-card p-5">
+            <h4 className="mb-3 text-sm font-semibold">学歴・資格</h4>
+            <ul className="space-y-1.5 text-sm text-muted">
+              <li>玉川大学 教育学部教育学科 卒業（2015年3月）</li>
+              <li>販売士 2級</li>
+              <li>小学校教諭一種免許状</li>
+            </ul>
+          </div>
+
           <div className="rounded-xl border border-border bg-card p-5">
             <h4 className="mb-3 text-sm font-semibold">業務領域</h4>
             <div className="flex flex-wrap gap-2">

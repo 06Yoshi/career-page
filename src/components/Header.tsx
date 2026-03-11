@@ -9,6 +9,9 @@ export function Header() {
           <a href="#about" className="transition hover:text-foreground">
             About
           </a>
+          <a href="#career" className="transition hover:text-foreground">
+            Career
+          </a>
           <a href="#skills" className="transition hover:text-foreground">
             Skills
           </a>

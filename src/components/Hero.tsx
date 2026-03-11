@@ -10,9 +10,9 @@ export function Hero() {
         <span className="text-accent">AI で業務を再設計する</span>
       </h1>
       <p className="mb-10 max-w-2xl text-lg leading-relaxed text-muted">
-        非エンジニアでありながら、Claude Code / Python / GAS を駆使して
+        小売の現場から会計・事業管理へ。10年のキャリアで培った現場感覚と、
         <br className="hidden sm:block" />
-        Webアプリ 7本・自動化ツール 40本以上を開発・本番運用。
+        Claude Code / Python / GAS で独学構築した 40+ の自動化ツール。
         <br className="hidden sm:block" />
         FP&A の立ち上げと、AI を活用した社内インフラ構築を目指しています。
       </p>
