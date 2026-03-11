@@ -54,6 +54,17 @@ export function About() {
 
           <div>
             <h3 className="mb-3 text-[12px] font-semibold tracking-[0.2em] text-accent">
+              WORK STYLE
+            </h3>
+            <ul className="space-y-2 text-[14px] leading-[1.8] text-muted">
+              <li>「まずやってみる」が基本。小さく試して、素早く改善する</li>
+              <li>現場に出向いて課題を拾う。机上だけで考えない</li>
+              <li>大きな改善も、地味な改善も、同じ熱量で取り組む</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="mb-3 text-[12px] font-semibold tracking-[0.2em] text-accent">
               NEXT CAREER
             </h3>
             <ul className="space-y-1.5 text-[14px] text-muted">
