@@ -14,12 +14,20 @@ export function Footer() {
           ぜひお話しさせてください。
         </p>
 
-        <div className="mb-16 flex justify-center gap-4">
+        <div className="mb-16 flex flex-wrap justify-center gap-4">
           <a
             href="mailto:music.yopn@gmail.com"
             className="rounded-full bg-white px-8 py-3 text-[13px] font-medium text-accent transition hover:opacity-90"
           >
             メールで連絡する
+          </a>
+          <a
+            href="https://www.linkedin.com/in/yoshiaki-ikeda"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full border border-white/25 px-8 py-3 text-[13px] font-medium text-white transition hover:bg-white/10"
+          >
+            LinkedIn
           </a>
         </div>
 
